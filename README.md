@@ -10,6 +10,8 @@ A web-based AI writing assistant built with Streamlit and the Google Gemini API 
 - *Multi-Tab Dashboard:* Side-by-side comparison, live word/character counts, one-click copy, .txt download, and recent session history (up to 10 entries).
 - *Quota & Secret Safety:* API credentials are loaded via Streamlit Secrets or environment variables with a 2,000-character input limit per request.
 
+Live demo-https://prince-ai-writing-studio.streamlit.app
+
 ## Tech Stack
 - Python
 - Streamlit
